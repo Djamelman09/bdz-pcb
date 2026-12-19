@@ -5,7 +5,7 @@ import JSZip from "jszip";
 import { createClient } from "@supabase/supabase-js";
 
 const supabase = createClient(
-  "https://supabase.co",
+  "https://" + "vumldsxanshsawfxgfko" + ".supabase.co",
   "sb_publishable_z9DlHTIBAOmYLJz3jFRJaA_SzHrMWCW"
 );
 
