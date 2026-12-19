@@ -9,8 +9,8 @@ import {
 } from "lucide-react";
 
 const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!
+  "https://supabase.co",
+  "sb_publishable_z9DlHTIBAOmYLJz3jFRJaA_SzHrMWCW"
 );
 
 const WILAYAS = [
